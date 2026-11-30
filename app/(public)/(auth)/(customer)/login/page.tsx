@@ -90,14 +90,14 @@ export default function LoginPage() {
                             <div className="h-1 w-16 bg-gradient-to-r from-primary to-cyan-400 rounded-full"></div>
                         </div>
 
-                        <h2
+                        <h1
                             className={cn(
                                 "text-3xl font-bold mb-2 text-center",
                                 sourceSerif4.className,
                             )}
                         >
                             Welcome <span className="text-primary">Back</span>
-                        </h2>
+                        </h1>
 
                         <p className="text-gray-600 text-center mb-8">
                             Sign in to your account to continue

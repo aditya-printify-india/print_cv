@@ -1,4 +1,17 @@
+import type { Metadata } from "next";
 import { EditProductForm } from "@/components/admin/product/form/edit-product-form";
+
+export async function generateMetadata({
+    params,
+}: {
+    params: Promise<{ id: string }>;
+}): Promise<Metadata> {
+    const { id } = await params;
+    return {
+        title: `Edit Product #${id}`,
+        description: `Edit attributes, variants, pricing, and images for printing product #${id}.`,
+    };
+}
 import { SidebarTrigger } from "@/components/ui/sidebar";
 import { Prisma } from "@/lib/prisma";
 

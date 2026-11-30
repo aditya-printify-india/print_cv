@@ -3,6 +3,24 @@ import { designCategory } from "@prisma/client";
 import { unstable_cache } from "next/cache";
 import Link from "next/link";
 import React from "react";
+import type { Metadata } from "next";
+import { BreadcrumbJsonLd } from "@/components/seo/json-ld";
+import { BASE_URL } from "@/lib/constants";
+import { buildPageMetadata } from "@/lib/seo-data";
+
+export const metadata: Metadata = buildPageMetadata({
+    title: "Free Design Templates - Print-Ready CDR & Graphics",
+    description:
+        "Browse and download free professional print-ready design templates for business cards, brochures, flyers, banners, letterheads, and more by Aditya Printify India.",
+    path: "/free_design",
+    keywords: [
+        "free design templates",
+        "CDR design templates",
+        "visiting card design template free download",
+        "pamphlet flyer design template",
+        "print ready templates India",
+    ],
+});
 
 type HeaderProps = {
     title: string;
@@ -47,9 +65,9 @@ const CategoryCard = ({ category }: CategoryCardProps) => (
                 className="w-full h-28 sm:h-32 object-cover group-hover:scale-105 transition-transform duration-500"
             />
             <div className="p-2">
-                <h3 className="text-sm font-bold text-gray-800 mb-1 group-hover:text-blue-600">
+                <h2 className="text-sm font-bold text-gray-800 mb-1 group-hover:text-blue-600">
                     {category.name}
-                </h3>
+                </h2>
 
                 <p className="text-xs text-cyan-600 font-semibold">
                     🎨{" "}
@@ -94,7 +112,16 @@ export default async function CategoriesPage() {
 
     return (
         <div className="min-h-screen font-sans flex flex-col">
-            <main className="flex-grow">
+            <BreadcrumbJsonLd
+                items={[
+                    { name: "Home", url: BASE_URL },
+                    {
+                        name: "Free Design Templates",
+                        url: `${BASE_URL}/free_design`,
+                    },
+                ]}
+            />
+            <div className="flex-grow">
                 <Header
                     title="Free Design Templates"
                     description="Browse our collection of professional design templates. Click any category to explore and download."
@@ -109,7 +136,7 @@ export default async function CategoriesPage() {
                         ))}
                     </div>
                 </section>
-            </main>
+            </div>
         </div>
     );
 }

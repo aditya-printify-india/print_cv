@@ -2,10 +2,8 @@ import { Prisma } from "@/lib/prisma";
 import { taskTypeFormSchema } from "@/schemas/taskType.form.schema";
 import { Prisma as PrismaType, ROLE } from "@prisma/client";
 import { QuerySchema } from "@/schemas/query.param.schema";
-import {
-    allowedRoleForOrderManagement,
-    defaultDepartmentsPerPage,
-} from "@/lib/constants";
+import { defaultDepartmentsPerPage } from "@/lib/constants";
+import { allowedRoleForOrderManagement } from "@/lib/prisma-constants";
 import serverResponse from "@/lib/serverResponse";
 import { auth } from "@/lib/auth";
 

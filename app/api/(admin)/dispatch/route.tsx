@@ -1,8 +1,6 @@
 import { auth } from "@/lib/auth";
-import {
-    allowedRoleForDispatchManagement,
-    defaultOrderPerPage,
-} from "@/lib/constants";
+import { defaultOrderPerPage } from "@/lib/constants";
+import { allowedRoleForDispatchManagement } from "@/lib/prisma-constants";
 import { Prisma } from "@/lib/prisma";
 import serverResponse from "@/lib/serverResponse";
 import { QuerySchema } from "@/schemas/query.param.schema";

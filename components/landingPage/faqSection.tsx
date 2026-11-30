@@ -13,33 +13,7 @@ import {
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { MessageSquareText } from "lucide-react";
-
-const faqs = [
-    {
-        question: "What printing services do you offer?",
-        answer: "We offer a comprehensive range of printing services including business cards, brochures, flyers, posters, banners, custom stationery, packaging materials, large format printing, promotional items, and more. Our services cater to businesses of all sizes and individual needs.",
-    },
-    {
-        question: "How long will my order take to complete?",
-        answer: "Turnaround times vary depending on the complexity and size of your order. Standard jobs typically take 3-5 business days from approval of your design to shipping. Rush services are available for an additional fee, with some projects eligible for same-day or next-day production.",
-    },
-    {
-        question: "What file formats do you accept for printing?",
-        answer: "We accept a variety of file formats including PDF, AI, PSD, JPG, PNG, and TIFF. For best results, we recommend high-resolution PDFs with fonts embedded and all images converted to CMYK color mode. Our design team can also help convert your files if needed.",
-    },
-    {
-        question: "Do you offer design services?",
-        answer: "Yes! Our in-house design team can help create or refine your artwork to ensure it looks perfect when printed. We offer everything from minor adjustments to complete design services. Just let us know what you need when placing your order.",
-    },
-    {
-        question: "What is your minimum order quantity?",
-        answer: "Minimum order quantities vary by product. Business cards typically start at 1000 pieces, while flyers and brochures may start at 1000-2000 pieces. For specialty items, minimums may be higher. We also offer small batch printing for certain products to accommodate smaller needs.",
-    },
-    {
-        question: "Do you offer samples before placing a bulk order?",
-        answer: "Yes, we offer sample packs of our paper stocks and finish options, as well as the option to order a physical proof of your specific project before committing to a larger quantity. There may be a small fee for custom proofs, which is credited toward your final order.",
-    },
-];
+import { HOME_FAQS } from "@/lib/seo-data";
 
 export default function FaqSection() {
     return (
@@ -68,7 +42,7 @@ export default function FaqSection() {
                         collapsible
                         className="w-full space-y-4"
                     >
-                        {faqs.map((faq, index) => (
+                        {HOME_FAQS.map((faq, index) => (
                             <motion.div
                                 key={index}
                                 initial={{ opacity: 0, y: 10 }}

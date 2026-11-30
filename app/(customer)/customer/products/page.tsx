@@ -1,4 +1,11 @@
+import type { Metadata } from "next";
 import ProductLists from "@/components/product/ProductList";
+
+export const metadata: Metadata = {
+    title: "Printing Products",
+    description:
+        "Browse available printing products and specifications in your selected category.",
+};
 import { Prisma } from "@/lib/prisma";
 import { redirect } from "next/navigation";
 import Link from "next/link";

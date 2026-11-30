@@ -16,6 +16,16 @@ import {
     Award,
     ChevronRight,
 } from "lucide-react";
+import { ABOUT_DETAILED_SERVICES } from "@/lib/seo-data";
+
+const SERVICE_ICONS: Record<string, React.ReactNode> = {
+    commercial: <Printer className="h-5 w-5" />,
+    corporate: <Building2 className="h-5 w-5" />,
+    design: <Palette className="h-5 w-5" />,
+    events: <Users className="h-5 w-5" />,
+    "large-format": <LayoutGrid className="h-5 w-5" />,
+    "premium-finishes": <Award className="h-5 w-5" />,
+};
 
 interface ServiceCardProps {
     icon: React.ReactNode;
@@ -71,9 +81,10 @@ function ServiceCard({
                 <div className="pt-2 border-t border-gray-100">
                     <Link
                         href={href}
+                        aria-label={`Explore ${title}`}
                         className="text-primary text-xs font-medium flex items-center group/link"
                     >
-                        Learn more
+                        Explore {title}
                         <ArrowRight className="ml-1 h-3 w-3 group-hover/link:translate-x-1 transition-transform duration-300" />
                     </Link>
                 </div>
@@ -83,57 +94,6 @@ function ServiceCard({
 }
 
 export default function ServicesSection() {
-    const services = [
-        {
-            icon: <Printer className="h-5 w-5" />,
-            title: "Commercial Printing",
-            description:
-                "High-quality printing services for businesses including brochures, catalogs, flyers, and more.",
-            href: "/services/commercial",
-            color: "bg-primary/10",
-        },
-        {
-            icon: <Building2 className="h-5 w-5" />,
-            title: "Corporate Identity",
-            description:
-                "Business cards, letterheads, envelopes, and other essentials to establish your brand identity.",
-            href: "/services/corporate",
-            color: "bg-cyan-500/10",
-        },
-        {
-            icon: <Palette className="h-5 w-5" />,
-            title: "Design Services",
-            description:
-                "Professional graphic design services to create stunning visuals for your print materials.",
-            href: "/services/design",
-            color: "bg-purple-500/10",
-        },
-        {
-            icon: <Users className="h-5 w-5" />,
-            title: "Event Materials",
-            description:
-                "Banners, posters, tickets, and promotional items for trade shows, conferences, and events.",
-            href: "/services/events",
-            color: "bg-amber-500/10",
-        },
-        {
-            icon: <LayoutGrid className="h-5 w-5" />,
-            title: "Large Format",
-            description:
-                "Attention-grabbing banners, signs, posters, and display graphics in various sizes.",
-            href: "/services/large-format",
-            color: "bg-emerald-500/10",
-        },
-        {
-            icon: <Award className="h-5 w-5" />,
-            title: "Premium Finishes",
-            description:
-                "Elevate your prints with foil stamping, embossing, spot UV, and other premium finishing options.",
-            href: "/services/premium-finishes",
-            color: "bg-rose-500/10",
-        },
-    ];
-
     return (
         <section className="pt-12 relative overflow-hidden">
             {/* Background Elements */}
@@ -180,10 +140,14 @@ export default function ServicesSection() {
                 </motion.div>
 
                 <div className="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 md:gap-8 mb-12">
-                    {services.map((service, index) => (
+                    {ABOUT_DETAILED_SERVICES.map((service, index) => (
                         <ServiceCard
-                            key={index}
-                            icon={service.icon}
+                            key={service.key}
+                            icon={
+                                SERVICE_ICONS[service.key] ?? (
+                                    <Printer className="h-5 w-5" />
+                                )
+                            }
                             title={service.title}
                             description={service.description}
                             href={service.href}

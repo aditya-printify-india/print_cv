@@ -78,6 +78,7 @@ export default function NavbarLinks() {
 
     return (
         <nav
+            aria-label="Main navigation"
             className={cn(
                 "transition-all duration-300 font-medium w-full z-50",
                 sourceSerif4.className,
@@ -297,6 +298,12 @@ export default function NavbarLinks() {
                             variant="ghost"
                             size="icon"
                             onClick={toggleMobileMenu}
+                            aria-label={
+                                isMobileMenuOpen
+                                    ? "Close navigation menu"
+                                    : "Open navigation menu"
+                            }
+                            aria-expanded={isMobileMenuOpen}
                             className="text-foreground h-8 w-8"
                         >
                             {isMobileMenuOpen ? (
@@ -413,10 +420,10 @@ export default function NavbarLinks() {
                                 <p className="text-xs font-medium">
                                     Contact us at{" "}
                                     <a
-                                        href="mailto:support@printify.com"
+                                        href={`mailto:${COMPANY_DATA.email}`}
                                         className="text-primary"
                                     >
-                                        support@printify.com
+                                        {COMPANY_DATA.email}
                                     </a>
                                 </p>
                             </div>

@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import { Prisma } from "@/lib/prisma";
-import { allowedRoleForCategoryAndProductManagement } from "@/lib/constants";
+import { allowedRoleForCategoryAndProductManagement } from "@/lib/prisma-constants";
 import { auth } from "@/lib/auth";
 import serverResponse from "@/lib/serverResponse";
 import { ROLE } from "@prisma/client";

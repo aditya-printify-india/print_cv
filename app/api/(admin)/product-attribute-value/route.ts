@@ -2,7 +2,7 @@ import { NextResponse } from "next/server";
 import { Prisma } from "@/lib/prisma";
 import { ProductAttributeValueSchema } from "@/schemas/product.attribute.value.form.schema";
 import serverResponse from "@/lib/serverResponse";
-import { allowedRoleForCategoryAndProductManagement } from "@/lib/constants";
+import { allowedRoleForCategoryAndProductManagement } from "@/lib/prisma-constants";
 import { ROLE } from "@prisma/client";
 import { auth } from "@/lib/auth";
 

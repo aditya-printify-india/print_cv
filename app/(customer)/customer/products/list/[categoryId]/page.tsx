@@ -1,4 +1,11 @@
+import type { Metadata } from "next";
 import { Prisma } from "@/lib/prisma";
+
+export const metadata: Metadata = {
+    title: "Bulk Printing Products",
+    description:
+        "Configure sizes, quantities, paper options, and place bulk printing orders.",
+};
 import { redirect } from "next/navigation";
 import ProductDetails from "./components/productDetail";
 import { auth } from "@/lib/auth";

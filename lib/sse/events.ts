@@ -1,5 +1,5 @@
 import { sseManager } from "./connection-manager";
-import { allowedRoleForOrderManagement } from "@/lib/constants";
+import { allowedRoleForOrderManagement } from "@/lib/prisma-constants";
 
 /**
  * Call this whenever a new order is placed or file is uploaded

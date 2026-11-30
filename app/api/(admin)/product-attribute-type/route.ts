@@ -2,7 +2,7 @@ import { Prisma } from "@/lib/prisma";
 import { ProductAttributeTypeSchema } from "@/schemas/product.attribute.type.form.schema";
 import serverResponse from "@/lib/serverResponse";
 import { ROLE } from "@prisma/client";
-import { allowedRoleForCategoryAndProductManagement } from "@/lib/constants";
+import { allowedRoleForCategoryAndProductManagement } from "@/lib/prisma-constants";
 import { auth } from "@/lib/auth";
 
 export async function GET(request: Request) {

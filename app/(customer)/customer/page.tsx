@@ -1,4 +1,11 @@
+import type { Metadata } from "next";
 import { auth } from "@/lib/auth";
+
+export const metadata: Metadata = {
+    title: "Customer Dashboard",
+    description:
+        "View your wallet balance, recent printing orders, transactions, and account overview at Aditya Printify India.",
+};
 import { redirect } from "next/navigation";
 import { Prisma } from "@/lib/prisma";
 import { Card, CardContent } from "@/components/ui/card";

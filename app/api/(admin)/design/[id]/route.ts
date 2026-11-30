@@ -2,10 +2,8 @@ import { NextResponse } from "next/server";
 import { Prisma } from "@/lib/prisma";
 import { auth } from "@/lib/auth";
 import serverResponse from "@/lib/serverResponse";
-import {
-    allowedRoleForCategoryAndProductManagement,
-    maxImageSize,
-} from "@/lib/constants";
+import { maxImageSize } from "@/lib/constants";
+import { allowedRoleForCategoryAndProductManagement } from "@/lib/prisma-constants";
 import { ROLE } from "@prisma/client";
 import { deleteFile, uploadFile } from "@/lib/storage";
 import { designItemSchema } from "@/schemas/design.item.form.schema";

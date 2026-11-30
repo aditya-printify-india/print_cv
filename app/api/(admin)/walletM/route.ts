@@ -1,8 +1,6 @@
 import { auth } from "@/lib/auth";
-import {
-    allowedRoleForAccountManagement,
-    defaultCustomerPerPage,
-} from "@/lib/constants";
+import { defaultCustomerPerPage } from "@/lib/constants";
+import { allowedRoleForAccountManagement } from "@/lib/prisma-constants";
 import serverResponse from "@/lib/serverResponse";
 import { Prisma as PrismaType, ROLE } from "@prisma/client";
 import { Prisma } from "@/lib/prisma";

@@ -2,11 +2,8 @@
 
 import { Prisma } from "@/lib/prisma";
 import { Prisma as PrismaType, ROLE } from "@prisma/client";
-import {
-    allowedRoleForCarouselManagement,
-    allowedRoleForCategoryAndProductManagement,
-    defaultCarouselPerPage,
-} from "@/lib/constants";
+import { defaultCarouselPerPage } from "@/lib/constants";
+import { allowedRoleForCarouselManagement, allowedRoleForCategoryAndProductManagement } from "@/lib/prisma-constants";
 import { auth } from "@/lib/auth";
 import { deleteFile, uploadFile } from "@/lib/storage";
 import { revalidatePath, revalidateTag } from "next/cache";

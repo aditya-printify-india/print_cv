@@ -2,7 +2,7 @@ import { auth } from "@/lib/auth";
 import serverResponse from "@/lib/serverResponse";
 import { ROLE } from "@prisma/client";
 import { Prisma } from "@/lib/prisma";
-import { allowedRoleForAccountManagement } from "@/lib/constants";
+import { allowedRoleForAccountManagement } from "@/lib/prisma-constants";
 
 export async function GET(
     req: Request,

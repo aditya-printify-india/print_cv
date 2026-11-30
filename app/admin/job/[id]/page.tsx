@@ -1,4 +1,17 @@
+import type { Metadata } from "next";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+
+export async function generateMetadata({
+    params,
+}: {
+    params: Promise<{ id: string }>;
+}): Promise<Metadata> {
+    const { id } = await params;
+    return {
+        title: `Job #${id}`,
+        description: `Manage orders, production tasks, verification, and completion status for print job #${id}.`,
+    };
+}
 import {
     Table,
     TableBody,
@@ -20,7 +33,7 @@ import DeleteTask from "./components/delete-task";
 import CompleteJobButton from "./components/completeJobButton";
 import { auth } from "@/lib/auth";
 import { redirect } from "next/navigation";
-import { allowedRoleForJobManagement } from "@/lib/constants";
+import { allowedRoleForJobManagement } from "@/lib/prisma-constants";
 import { ROLE } from "@prisma/client";
 import { SidebarTrigger } from "@/components/ui/sidebar";
 import { ViewFilesModal } from "@/components/view-files-modal";

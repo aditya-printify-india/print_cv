@@ -1,4 +1,11 @@
+import type { Metadata } from "next";
 import FileUploadPage from "@/components/order/FileUploadPage";
+
+export const metadata: Metadata = {
+    title: "Upload Order Files",
+    description:
+        "Upload print-ready front, back, and UV PDF artwork files for your printing orders.",
+};
 import { auth } from "@/lib/auth";
 import {
     order,

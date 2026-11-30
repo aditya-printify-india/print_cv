@@ -4,51 +4,7 @@ import React from "react";
 import { motion } from "motion/react";
 import { sourceSerif4 } from "@/lib/font";
 import { cn } from "@/lib/utils";
-
-const categories = [
-    {
-        name: "Business Essentials",
-        description:
-            "Professional business cards, letterheads, envelopes, and corporate stationery",
-        icon: "M2 7h20v14a2 2 0 01-2 2H4a2 2 0 01-2-2V7zm14 14V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16",
-        color: "from-blue-500 to-cyan-500",
-    },
-    {
-        name: "Marketing Materials",
-        description:
-            "Eye-catching brochures, flyers, postcards, and promotional items",
-        icon: "M3 9h18v10a2 2 0 01-2 2H5a2 2 0 01-2-2V9zm0 0l2.45-4.9A2 2 0 017.24 3h9.52a2 2 0 011.8 1.1L21 9zM12 3v6",
-        color: "from-purple-500 to-pink-500",
-    },
-    {
-        name: "Publications",
-        description:
-            "High-quality books, magazines, catalogs, and custom publishing solutions",
-        icon: "M4 19.5A2.5 2.5 0 016.5 17H20M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z",
-        color: "from-amber-500 to-orange-500",
-    },
-    {
-        name: "Personalized Gifts",
-        description:
-            "Custom photo gifts, calendars, greeting cards, and personalized merchandise",
-        icon: "M20 12v10H4V12M2 7h20v5M12 22V7M12 7H7.5a2.5 2.5 0 010-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 000-5C13 2 12 7 12 7z",
-        color: "from-emerald-500 to-teal-500",
-    },
-    {
-        name: "Large Format",
-        description:
-            "Banners, posters, signage, trade show displays, and architectural prints",
-        icon: "M1 6v16l7-4 8 4 7-4V2l-7 4-8-4-7 4zM8 2v16M16 6v16",
-        color: "from-red-500 to-rose-500",
-    },
-    {
-        name: "Custom Apparel",
-        description:
-            "Branded t-shirts, hoodies, caps, workwear, and promotional clothing",
-        icon: "M20.38 3.46L16 2a4 4 0 01-8 0L3.62 3.46a2 2 0 00-1.34 2.23l.58 3.47a1 1 0 00.99.84H6v10a2 2 0 002 2h8a2 2 0 002-2V10h2.15a1 1 0 00.99-.84l.58-3.47a2 2 0 00-1.34-2.23z",
-        color: "from-indigo-500 to-violet-500",
-    },
-];
+import { ABOUT_SERVICE_CATEGORIES } from "@/lib/seo-data";
 
 export default function ServiceCategories() {
     return (
@@ -76,7 +32,7 @@ export default function ServiceCategories() {
                         sourceSerif4.className,
                     )}
                 >
-                    <h2 className="text-3xl font-bold relative inline-block">
+                    <h1 className="text-3xl font-bold relative inline-block">
                         Exceptional Print Solutions for{" "}
                         <span className="text-primary relative">
                             Every Vision
@@ -93,7 +49,7 @@ export default function ServiceCategories() {
                                 />
                             </svg>
                         </span>
-                    </h2>
+                    </h1>
                     <p className="text-base text-muted-foreground mt-4 md:mt-6">
                         From business essentials to large format displays, our
                         premium printing services bring your ideas to life with
@@ -102,9 +58,9 @@ export default function ServiceCategories() {
                 </motion.div>
 
                 <div className="grid grid-cols-2 lg:grid-cols-3 gap-4 md:gap-8">
-                    {categories.map((category, index) => (
+                    {ABOUT_SERVICE_CATEGORIES.map((category, index) => (
                         <motion.div
-                            key={index}
+                            key={category.name}
                             initial={{ opacity: 0, y: 20 }}
                             whileInView={{ opacity: 1, y: 0 }}
                             transition={{
@@ -124,14 +80,15 @@ export default function ServiceCategories() {
                                             fill="none"
                                             stroke="currentColor"
                                             strokeWidth="1.5"
+                                            aria-hidden="true"
                                         >
                                             <path d={category.icon} />
                                         </svg>
                                     </div>
                                 </div>
-                                <h3 className="text-base md:text-lg font-semibold mb-2 group-hover:text-primary transition-colors">
+                                <h2 className="text-base md:text-lg font-semibold mb-2 group-hover:text-primary transition-colors">
                                     {category.name}
-                                </h3>
+                                </h2>
                                 <p className="text-sm text-gray-600 max-w-xs">
                                     {category.description}
                                 </p>

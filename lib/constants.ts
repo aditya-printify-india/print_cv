@@ -1,5 +1,3 @@
-import { ROLE, STATUS } from "@prisma/client";
-
 export const perPageData = 2;
 export const defaultCustomerPerPage = 1;
 export const defaultTransactionPerPage = 1;
@@ -24,23 +22,6 @@ export const allowedImageMimeType = [
     "image/webp",
 ];
 
-export const allowedRoleForOrderManagement: ROLE[] = ["ADMIN", "ORDER_MANAGER"];
-export const allowedRoleForCarouselManagement: ROLE[] = ["ADMIN"];
-export const allowedRoleForCategoryAndProductManagement: ROLE[] = [
-    "ADMIN",
-    "PRODUCT_MANAGER",
-];
-export const allowedRoleForAccountManagement: ROLE[] = ["ADMIN", "ACCOUNTANT"];
-export const allowedRoleForJobManagement: ROLE[] = ["ADMIN", "JOB_MANAGER"];
-export const allowedRoleForDispatchManagement: ROLE[] = ["ADMIN", "DISPATCHER"];
-export const allowedRoleForDistributionManagement: ROLE[] = [
-    "ADMIN",
-    "DISTRIBUTER",
-];
-
-// STATUS
-export const orderCancellableStatus: STATUS[] = ["PLACED", "FILE_UPLOADED"];
-
 // TAX
 export const IGST_TAX_IN_PERCENTAGE = 0.18;
 export const FILE_UPLOAD_EMAIL_CHARGE = 20;
@@ -58,3 +39,9 @@ export const COMPANY_DATA = {
     email: "adityaprintify@gmail.com",
     gst: "07ABDCA7756Q1ZX",
 };
+
+export const BASE_URL = "https://www.printvc.com";
+
+export const GA_MEASUREMENT_ID =
+    process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID || "G-GCVE1MTB81";
+export const GTM_ID = process.env.NEXT_PUBLIC_GTM_ID || "GTM-W3BXRB7Z";

@@ -10,6 +10,23 @@ import {
 } from "lucide-react";
 import { unstable_cache } from "next/cache";
 import Link from "next/link";
+import type { Metadata } from "next";
+import { buildPageMetadata } from "@/lib/seo-data";
+
+export async function generateMetadata({
+    params,
+}: {
+    params: Promise<{ id: string }>;
+}): Promise<Metadata> {
+    const { id } = await params;
+    return buildPageMetadata({
+        title: "Design Templates",
+        description:
+            "Download print-ready CDR design templates from Aditya Printify India.",
+        path: `/free_design/${id}`,
+        noIndex: true,
+    });
+}
 
 const PageHeader = ({ title }: { title: string }) => {
     const currentDate = new Date().toLocaleDateString("en-IN", {
@@ -218,7 +235,7 @@ export default async function CategoryItemsPage({
     if (isNaN(categoryId)) {
         return (
             <div className="bg-gray-50 min-h-screen font-sans flex flex-col">
-                <main className="flex-grow">
+                <div className="flex-grow">
                     <PageHeader title="Invalid URL" />
                     <div className="container mx-auto px-6 py-12">
                         <InfoMessage
@@ -227,7 +244,7 @@ export default async function CategoryItemsPage({
                             icon={TriangleAlert}
                         />
                     </div>
-                </main>
+                </div>
             </div>
         );
     }
@@ -271,7 +288,7 @@ export default async function CategoryItemsPage({
     if (!categoryData) {
         return (
             <div className="bg-gray-50 min-h-screen font-sans flex flex-col">
-                <main className="flex-grow">
+                <div className="flex-grow">
                     <PageHeader title="Category Not Found" />
                     <div className="container mx-auto px-6 py-12">
                         <InfoMessage
@@ -280,7 +297,7 @@ export default async function CategoryItemsPage({
                             icon={Frown}
                         />
                     </div>
-                </main>
+                </div>
             </div>
         );
     }
@@ -289,7 +306,7 @@ export default async function CategoryItemsPage({
 
     return (
         <div className="bg-gray-50 min-h-screen font-sans flex flex-col">
-            <main className="flex-grow">
+            <div className="flex-grow">
                 <PageHeader title={categoryData?.name} />
                 <div className="container mx-auto px-6 py-12">
                     <ItemGrid items={categoryData?.designs} />
@@ -299,7 +316,7 @@ export default async function CategoryItemsPage({
                         categoryId={id}
                     />
                 </div>
-            </main>
+            </div>
         </div>
     );
 }

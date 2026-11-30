@@ -29,7 +29,7 @@ export function HeroSection() {
                     <Button
                         size="lg"
                         variant="outline"
-                        onClick={() => router.push("/contact")}
+                        onClick={() => router.push("/#connect")}
                     >
                         Contact Us
                     </Button>

@@ -1,4 +1,11 @@
+import type { Metadata } from "next";
 import { QueryParams } from "@/types/types";
+
+export const metadata: Metadata = {
+    title: "Email File Orders",
+    description:
+        "Manage and verify printing orders submitted with artwork files via email.",
+};
 import { defaultOrderPerPage } from "@/lib/constants";
 import { SidebarTrigger } from "@/components/ui/sidebar";
 import { OrdersFilter } from "./components/filter";
@@ -6,7 +13,7 @@ import { Prisma } from "@/lib/prisma";
 import { Prisma as PrismaType, UPLOADVIA } from "@prisma/client";
 import { auth } from "@/lib/auth";
 import { redirect } from "next/navigation";
-import { allowedRoleForOrderManagement } from "@/lib/constants";
+import { allowedRoleForOrderManagement } from "@/lib/prisma-constants";
 import { ROLE } from "@prisma/client";
 import { OrdersTable } from "./components/OrdersTable";
 

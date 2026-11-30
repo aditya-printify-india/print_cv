@@ -3,7 +3,7 @@ import serverResponse from "@/lib/serverResponse";
 import { Prisma } from "@/lib/prisma";
 import { NextRequest } from "next/server";
 import { ROLE, STATUS } from "@prisma/client";
-import { allowedRoleForOrderManagement } from "@/lib/constants";
+import { allowedRoleForOrderManagement } from "@/lib/prisma-constants";
 
 export async function POST(request: NextRequest) {
     try {

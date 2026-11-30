@@ -1,6 +1,6 @@
 import { NextRequest } from "next/server";
 import { Prisma } from "@/lib/prisma";
-import { allowedRoleForJobManagement } from "@/lib/constants";
+import { allowedRoleForJobManagement } from "@/lib/prisma-constants";
 import { ROLE, TASK_STATUS } from "@prisma/client";
 import { auth } from "@/lib/auth";
 import serverResponse from "@/lib/serverResponse";

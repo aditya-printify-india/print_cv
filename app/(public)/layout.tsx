@@ -1,15 +1,15 @@
 import { Footer } from "@/components/landingPage/footer";
 import Navbar from "@/components/navbar/navbar";
 
-export default function RootLayout({
+export default function PublicLayout({
     children,
 }: Readonly<{
     children: React.ReactNode;
 }>) {
     return (
-        <div className="min-h-screen bg-background">
+        <div className="min-h-screen flex flex-col bg-background">
             <Navbar />
-            {children}
+            <main className="flex-grow">{children}</main>
             <Footer />
         </div>
     );

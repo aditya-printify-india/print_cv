@@ -6,7 +6,7 @@ import { Prisma } from "@/lib/prisma";
 import { Prisma as PrismaType, UPLOADVIA } from "@prisma/client";
 import { auth } from "@/lib/auth";
 import { redirect } from "next/navigation";
-import { allowedRoleForOrderManagement } from "@/lib/constants";
+import { allowedRoleForOrderManagement } from "@/lib/prisma-constants";
 import { ROLE } from "@prisma/client";
 import { OrdersTable } from "./OrdersTable";
 

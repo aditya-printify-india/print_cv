@@ -5,6 +5,23 @@ import { unstable_cache } from "next/cache";
 import Link from "next/link";
 import { redirect } from "next/navigation";
 import React from "react";
+import type { Metadata } from "next";
+import { buildPageMetadata } from "@/lib/seo-data";
+
+export async function generateMetadata({
+    params,
+}: {
+    params: Promise<{ id: string }>;
+}): Promise<Metadata> {
+    const { id } = await params;
+    return buildPageMetadata({
+        title: "Design Subcategories",
+        description:
+            "Browse print-ready design template subcategories at Aditya Printify India.",
+        path: `/free_design/subCategory/${id}`,
+        noIndex: true,
+    });
+}
 
 type CategoryCardProps = {
     category: designCategory & {
@@ -138,7 +155,7 @@ export default async function CategoriesPage({
 
     return (
         <div className="min-h-screen font-sans flex flex-col">
-            <main className="flex-grow">
+            <div className="flex-grow">
                 <PageHeader
                     title={parentCategory?.name || "Design Categories"}
                     // description={
@@ -155,7 +172,7 @@ export default async function CategoriesPage({
                         ))}
                     </div>
                 </section>
-            </main>
+            </div>
         </div>
     );
 }

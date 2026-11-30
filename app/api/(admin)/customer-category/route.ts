@@ -1,6 +1,6 @@
 import { Prisma } from "@/lib/prisma";
 import { ROLE } from "@prisma/client";
-import { allowedRoleForAccountManagement } from "@/lib/constants";
+import { allowedRoleForAccountManagement } from "@/lib/prisma-constants";
 import serverResponse from "@/lib/serverResponse";
 import { auth } from "@/lib/auth";
 import { customerCategorySchema } from "@/schemas/customer.category.form.schema";

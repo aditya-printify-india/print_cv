@@ -1,4 +1,17 @@
+import type { Metadata } from "next";
 import { redirect } from "next/navigation";
+
+export async function generateMetadata({
+    params,
+}: {
+    params: Promise<{ id: string }>;
+}): Promise<Metadata> {
+    const { id } = await params;
+    return {
+        title: `Order #${id}`,
+        description: `View order status, artwork files, delivery details, and invoice for printing order #${id}.`,
+    };
+}
 import OrderDetailsPage from "@/components/order/orderPage";
 import { Prisma } from "@/lib/prisma";
 import { auth } from "@/lib/auth";

@@ -1,5 +1,5 @@
 import { auth } from "../../../../../lib/auth";
-import { allowedRoleForDispatchManagement } from "../../../../../lib/constants";
+import { allowedRoleForDispatchManagement } from "../../../../../lib/prisma-constants";
 import { Prisma } from "../../../../../lib/prisma";
 import serverResponse from "../../../../../lib/serverResponse";
 import { ROLE } from "@prisma/client";

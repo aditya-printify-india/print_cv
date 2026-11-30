@@ -104,23 +104,40 @@ export default function HomeCarousel({ slides }: { slides: carousel[] }) {
                                             )}
                                         ></div>
 
-                                        {slide.title && (
-                                            <h1
-                                                className={cn(
-                                                    "text-2xl sm:text-3xl font-bold text-white/85 tracking-tight leading-tight mb-4 drop-shadow-xl",
-                                                    isLoaded &&
-                                                        activeIndex === idx
-                                                        ? "animate-slide-up opacity-100"
-                                                        : "opacity-0 translate-y-8",
-                                                )}
-                                                style={{
-                                                    transition:
-                                                        "all 0.7s cubic-bezier(0.23, 1, 0.32, 1) 0.1s",
-                                                }}
-                                            >
-                                                {slide.title}
-                                            </h1>
-                                        )}
+                                        {slide.title &&
+                                            (idx === 0 ? (
+                                                <h1
+                                                    className={cn(
+                                                        "text-2xl sm:text-3xl font-bold text-white/85 tracking-tight leading-tight mb-4 drop-shadow-xl",
+                                                        isLoaded &&
+                                                            activeIndex === idx
+                                                            ? "animate-slide-up opacity-100"
+                                                            : "opacity-0 translate-y-8",
+                                                    )}
+                                                    style={{
+                                                        transition:
+                                                            "all 0.7s cubic-bezier(0.23, 1, 0.32, 1) 0.1s",
+                                                    }}
+                                                >
+                                                    {slide.title}
+                                                </h1>
+                                            ) : (
+                                                <h2
+                                                    className={cn(
+                                                        "text-2xl sm:text-3xl font-bold text-white/85 tracking-tight leading-tight mb-4 drop-shadow-xl",
+                                                        isLoaded &&
+                                                            activeIndex === idx
+                                                            ? "animate-slide-up opacity-100"
+                                                            : "opacity-0 translate-y-8",
+                                                    )}
+                                                    style={{
+                                                        transition:
+                                                            "all 0.7s cubic-bezier(0.23, 1, 0.32, 1) 0.1s",
+                                                    }}
+                                                >
+                                                    {slide.title}
+                                                </h2>
+                                            ))}
 
                                         {slide.description && (
                                             <p

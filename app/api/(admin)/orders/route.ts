@@ -1,8 +1,6 @@
 import { auth } from "@/lib/auth";
-import {
-    allowedRoleForOrderManagement,
-    defaultOrderPerPage,
-} from "@/lib/constants";
+import { defaultOrderPerPage } from "@/lib/constants";
+import { allowedRoleForOrderManagement } from "@/lib/prisma-constants";
 import serverResponse from "@/lib/serverResponse";
 import { QuerySchema } from "@/schemas/query.param.schema";
 import { Prisma as PrismaType, ROLE, STATUS } from "@prisma/client";

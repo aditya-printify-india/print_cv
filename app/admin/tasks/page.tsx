@@ -1,4 +1,11 @@
+import type { Metadata } from "next";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+
+export const metadata: Metadata = {
+    title: "My Tasks",
+    description:
+        "Track and complete assigned pending, in-progress, and finished production tasks.",
+};
 import { Prisma } from "@/lib/prisma";
 import { auth } from "@/lib/auth";
 import { redirect } from "next/navigation";

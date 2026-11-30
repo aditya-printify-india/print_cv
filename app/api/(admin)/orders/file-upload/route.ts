@@ -1,11 +1,8 @@
 import { auth } from "@/lib/auth";
 import serverResponse from "@/lib/serverResponse";
 import { uploadFile, deleteFile } from "@/lib/storage";
-import {
-    allowedFileMimeType,
-    allowedRoleForOrderManagement,
-    maxFileSize,
-} from "@/lib/constants";
+import { allowedFileMimeType, maxFileSize } from "@/lib/constants";
+import { allowedRoleForOrderManagement } from "@/lib/prisma-constants";
 import { Prisma } from "@/lib/prisma";
 import { NextRequest } from "next/server";
 import { ROLE, STATUS, UPLOAD_TYPE } from "@prisma/client";

@@ -1,4 +1,11 @@
+import type { Metadata } from "next";
 import React from "react";
+
+export const metadata: Metadata = {
+    title: "Carousel Management",
+    description:
+        "Manage homepage hero carousel slides, banners, titles, links, and display ordering.",
+};
 
 import {
     Table,

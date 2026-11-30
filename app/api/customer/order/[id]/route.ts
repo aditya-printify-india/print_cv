@@ -4,7 +4,7 @@ import { auth } from "@/lib/auth";
 import { deleteFiles } from "@/lib/storage";
 import { TRANSACTION_TYPE } from "@prisma/client";
 import { Prisma as PrismaType } from "@prisma/client";
-import { orderCancellableStatus } from "@/lib/constants";
+import { orderCancellableStatus } from "@/lib/prisma-constants";
 
 export async function POST(
     req: Request,

@@ -1,5 +1,5 @@
 import { auth } from "@/lib/auth";
-import { allowedRoleForJobManagement } from "@/lib/constants";
+import { allowedRoleForJobManagement } from "@/lib/prisma-constants";
 import serverResponse from "@/lib/serverResponse";
 import { ROLE } from "@prisma/client";
 import { Prisma } from "@/lib/prisma";

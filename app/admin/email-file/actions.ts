@@ -1,7 +1,7 @@
 "use server";
 
 import { auth } from "@/lib/auth";
-import { allowedRoleForOrderManagement } from "@/lib/constants";
+import { allowedRoleForOrderManagement } from "@/lib/prisma-constants";
 import { Prisma } from "@/lib/prisma";
 import { ROLE, STATUS } from "@prisma/client";
 import { revalidatePath } from "next/cache";

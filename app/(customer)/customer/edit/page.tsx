@@ -1,4 +1,11 @@
+import type { Metadata } from "next";
 import { auth } from "@/lib/auth";
+
+export const metadata: Metadata = {
+    title: "Edit Profile",
+    description:
+        "Manage your business details, contact information, GST number, and delivery address.",
+};
 import { redirect } from "next/navigation";
 import { Prisma } from "@/lib/prisma";
 import CustomerEditComponent from "./components/customer-edit-component";

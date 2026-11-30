@@ -1,7 +1,7 @@
 import { Prisma } from "@/lib/prisma";
 import { Prisma as PrismaType, ROLE } from "@prisma/client";
 import { auth } from "@/lib/auth";
-import { allowedRoleForOrderManagement } from "@/lib/constants";
+import { allowedRoleForOrderManagement } from "@/lib/prisma-constants";
 
 export async function getOrdersCountToReview() {
     const session = await auth();

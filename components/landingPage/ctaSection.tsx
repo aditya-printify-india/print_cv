@@ -6,6 +6,7 @@ import { sourceSerif4 } from "@/lib/font";
 import { motion } from "motion/react";
 import { Button } from "@/components/ui/button";
 import { CheckCircle2, Printer, Clock, Award, Users } from "lucide-react";
+import Link from "next/link";
 import { COMPANY_DATA } from "@/lib/constants";
 
 export default function CtaSection() {
@@ -40,15 +41,21 @@ export default function CtaSection() {
                                 Your vision comes to life exactly as imagined.
                             </p>
                             <div className="flex flex-col sm:flex-row gap-3">
-                                <Button className="w-full sm:w-auto bg-white text-primary hover:bg-white/90 shadow-lg group">
-                                    Start Your Project
-                                    <Printer className="ml-2 h-4 w-4" />
+                                <Button
+                                    asChild
+                                    className="w-full sm:w-auto bg-white text-primary hover:bg-white/90 shadow-lg group"
+                                >
+                                    <Link href="/categories">
+                                        Start Your Project
+                                        <Printer className="ml-2 h-4 w-4" />
+                                    </Link>
                                 </Button>
                                 <Button
+                                    asChild
                                     variant="outline"
-                                    className="w-full sm:w-auto border-white/30 text-black hover:bg-white10"
+                                    className="w-full sm:w-auto border-white/30 text-black hover:bg-white/90"
                                 >
-                                    Contact Our Team
+                                    <Link href="#connect">Contact Our Team</Link>
                                 </Button>
                             </div>
                         </div>

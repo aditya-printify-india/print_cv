@@ -2,10 +2,8 @@ import { Prisma } from "@/lib/prisma";
 import { jobFormSchema } from "@/schemas/job.form.schema";
 import { Prisma as PrismaType, ROLE } from "@prisma/client";
 import { QuerySchema } from "@/schemas/query.param.schema";
-import {
-    allowedRoleForJobManagement,
-    defaultJobsPerPage,
-} from "@/lib/constants";
+import { defaultJobsPerPage } from "@/lib/constants";
+import { allowedRoleForJobManagement } from "@/lib/prisma-constants";
 import serverResponse from "@/lib/serverResponse";
 import { auth } from "@/lib/auth";
 

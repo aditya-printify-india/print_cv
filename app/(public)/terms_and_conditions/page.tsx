@@ -1,9 +1,32 @@
-import { COMPANY_DATA } from "@/lib/constants";
+import { BASE_URL, COMPANY_DATA } from "@/lib/constants";
+import { BreadcrumbJsonLd } from "@/components/seo/json-ld";
+import { buildPageMetadata } from "@/lib/seo-data";
+import type { Metadata } from "next";
 import React from "react";
+
+export const metadata: Metadata = buildPageMetadata({
+    title: "Terms & Conditions",
+    description: `Terms and Conditions for ${COMPANY_DATA.name}. Read our B2B printing services terms, ordering policies, color matching, delivery guidelines, reprinting rules, and Delhi jurisdiction policy.`,
+    path: "/terms_and_conditions",
+    keywords: [
+        "Aditya Printify terms and conditions",
+        "B2B printing terms",
+        "printing press policies India",
+    ],
+});
 
 export default function TermsAndCondition() {
     return (
         <div className="min-h-screen py-4 px-4">
+            <BreadcrumbJsonLd
+                items={[
+                    { name: "Home", url: BASE_URL },
+                    {
+                        name: "Terms & Conditions",
+                        url: `${BASE_URL}/terms_and_conditions`,
+                    },
+                ]}
+            />
             <div className="max-w-6xl mx-auto">
                 {/* Header */}
                 <div className="text-center mb-6">
@@ -13,9 +36,9 @@ export default function TermsAndCondition() {
                 {/* Content Container */}
                 <div className="bg-white rounded-xl shadow-lg overflow-hidden">
                     <div className="bg-gradient-to-r from-primary to-cyan-500 p-3">
-                        <h2 className="text-lg font-semibold text-white text-center">
+                        <h1 className="text-lg font-semibold text-white text-center">
                             नियम और शर्तें | Terms & Conditions
-                        </h2>
+                        </h1>
                     </div>
 
                     <div className="p-4">
@@ -28,9 +51,9 @@ export default function TermsAndCondition() {
                                             हि
                                         </span>
                                     </div>
-                                    <h3 className="text-lg font-semibold text-gray-800">
+                                    <h2 className="text-lg font-semibold text-gray-800">
                                         हिंदी में नियम
-                                    </h3>
+                                    </h2>
                                 </div>
 
                                 <ol className="space-y-2">
@@ -218,9 +241,9 @@ export default function TermsAndCondition() {
                                             EN
                                         </span>
                                     </div>
-                                    <h3 className="text-lg font-semibold text-gray-800">
+                                    <h2 className="text-lg font-semibold text-gray-800">
                                         English Terms
-                                    </h3>
+                                    </h2>
                                 </div>
 
                                 <ol className="space-y-2">

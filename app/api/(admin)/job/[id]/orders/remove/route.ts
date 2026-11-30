@@ -1,7 +1,7 @@
 import { Prisma } from "@/lib/prisma";
 import serverResponse from "@/lib/serverResponse";
 import { auth } from "@/lib/auth";
-import { allowedRoleForJobManagement } from "@/lib/constants";
+import { allowedRoleForJobManagement } from "@/lib/prisma-constants";
 import { ROLE, STATUS } from "@prisma/client";
 
 export async function POST(

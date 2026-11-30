@@ -2,7 +2,7 @@ import { Prisma } from "@/lib/prisma";
 import { taskTypeFormSchema } from "@/schemas/taskType.form.schema";
 import { auth } from "@/lib/auth";
 import serverResponse from "@/lib/serverResponse";
-import { allowedRoleForOrderManagement } from "@/lib/constants";
+import { allowedRoleForOrderManagement } from "@/lib/prisma-constants";
 import { ROLE } from "@prisma/client";
 
 export async function GET(

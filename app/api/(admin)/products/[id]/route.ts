@@ -3,7 +3,7 @@ import { Prisma } from "@/lib/prisma";
 import { partialProductFormSchema } from "@/schemas/product.form.schema";
 import { auth } from "@/lib/auth";
 import serverResponse from "@/lib/serverResponse";
-import { allowedRoleForCategoryAndProductManagement } from "@/lib/constants";
+import { allowedRoleForCategoryAndProductManagement } from "@/lib/prisma-constants";
 import { ROLE } from "@prisma/client";
 import { deleteFiles } from "@/lib/storage";
 

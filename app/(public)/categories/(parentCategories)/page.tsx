@@ -4,6 +4,27 @@ import Link from "next/link";
 import { ShoppingBag } from "lucide-react";
 import { Prisma } from "@/lib/prisma";
 import { unstable_cache } from "next/cache";
+import type { Metadata } from "next";
+import { BreadcrumbJsonLd } from "@/components/seo/json-ld";
+import { BASE_URL } from "@/lib/constants";
+import { buildPageMetadata } from "@/lib/seo-data";
+
+export const metadata: Metadata = buildPageMetadata({
+    title: "Product Categories - All Printing Services",
+    description:
+        "Browse all printing product categories — visiting cards, tags, pamphlets, posters, letterheads, envelopes, ATM pouches, brochures, banners, and more at wholesale B2B prices from Aditya Printify India.",
+    path: "/categories",
+    keywords: [
+        "printing categories India",
+        "visiting cards printing",
+        "pamphlet poster printing",
+        "letterhead printing",
+        "custom envelopes printing",
+        "ATM pouch printing",
+        "tags printing",
+        "wholesale B2B printing products",
+    ],
+});
 
 export default async function ProductCategoryPage() {
     async function getCategories() {
@@ -69,5 +90,18 @@ export default async function ProductCategoryPage() {
             </div>
         );
     }
-    return <ProductCategories categories={sortedCategories} />;
+    return (
+        <>
+            <BreadcrumbJsonLd
+                items={[
+                    { name: "Home", url: BASE_URL },
+                    {
+                        name: "Product Categories",
+                        url: `${BASE_URL}/categories`,
+                    },
+                ]}
+            />
+            <ProductCategories categories={sortedCategories} />
+        </>
+    );
 }

@@ -34,7 +34,7 @@ export default function Header({
                 <div className="h-px w-10 bg-primary/30"></div>
             </div>
 
-            <h2 className="text-3xl font-bold leading-tight">
+            <h1 className="text-3xl font-bold leading-tight">
                 {!!category?.parentCategory ? (
                     <span>
                         {category?.parentCategory.name}{" "}
@@ -52,7 +52,7 @@ export default function Header({
                         </span>
                     </span>
                 )}
-            </h2>
+            </h1>
 
             {/* <p className="text-gray-600 md:text-lg leading-relaxed max-w-2xl mx-auto mb-6">
                 {!!category?.parentCategory

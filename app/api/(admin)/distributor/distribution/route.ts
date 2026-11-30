@@ -1,8 +1,6 @@
 import { auth } from "@/lib/auth";
-import {
-    allowedRoleForDistributionManagement,
-    defaultOrderPerPage,
-} from "@/lib/constants";
+import { defaultOrderPerPage } from "@/lib/constants";
+import { allowedRoleForDistributionManagement } from "@/lib/prisma-constants";
 import { Prisma as PrismaType } from "@prisma/client";
 import { Prisma } from "@/lib/prisma";
 import serverResponse from "@/lib/serverResponse";

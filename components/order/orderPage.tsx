@@ -15,7 +15,7 @@ import { useModal } from "@/hooks/use-modal";
 import { OrderDetailsPageProps } from "@/types/types";
 import { FileViewer } from "./components/FileViewer";
 import { OrderInfo } from "./components/OrderInfo";
-import { orderCancellableStatus } from "@/lib/constants";
+import { orderCancellableStatus } from "@/lib/prisma-constants";
 
 export default function OrderDetailsPage({ order }: OrderDetailsPageProps) {
     const { onOpen } = useModal();

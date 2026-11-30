@@ -1,11 +1,8 @@
 import { Prisma } from "@/lib/prisma";
 import { Prisma as PrismaType, ROLE } from "@prisma/client";
 import { QuerySchema } from "@/schemas/query.param.schema";
-import {
-    allowedRoleForCategoryAndProductManagement,
-    defaultProductCategoryPerPage,
-    maxImageSize,
-} from "@/lib/constants";
+import { defaultProductCategoryPerPage, maxImageSize } from "@/lib/constants";
+import { allowedRoleForCategoryAndProductManagement } from "@/lib/prisma-constants";
 import { getProductCategorySchema } from "@/schemas/product.category.form.schema";
 import { auth } from "@/lib/auth";
 import serverResponse from "@/lib/serverResponse";

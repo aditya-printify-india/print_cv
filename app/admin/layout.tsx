@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { AppSidebar } from "@/components/admin/sidebar/app-sidebar";
 import { SidebarProvider } from "@/components/ui/sidebar";
 import CheckSession from "@/components/checkSession";
@@ -6,6 +7,17 @@ import { AdminNotificationWrapper } from "@/components/admin/admin-notification-
 import { getOrdersCountToReview } from "./review/reminder.action";
 import { getPendingTaskCount } from "./tasks/task-count.action";
 import { AdminHeader } from "@/components/admin/admin-header";
+
+export const metadata: Metadata = {
+    title: {
+        default: "Admin Dashboard",
+        template: "%s | Admin - Aditya Printify India",
+    },
+    robots: {
+        index: false,
+        follow: false,
+    },
+};
 
 export default async function AdminLayout({
     children,

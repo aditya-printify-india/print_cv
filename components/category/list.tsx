@@ -1,28 +1,25 @@
 "use client";
 
 import React from "react";
-import { useRouter } from "next/navigation";
 import { CategoryCard } from "./card";
 import Header from "./header";
 import { productCategoryType } from "@/types/types";
+
+function getCategoryHref(category: productCategoryType): string {
+    if (category?._count?.subCategories > 0) {
+        return `/categories/${category.id}`;
+    }
+    if (category?.isList) {
+        return `/customer/products/list/${category.id}`;
+    }
+    return `/customer/products?categoryId=${category.id}`;
+}
 
 export const ProductCategories = ({
     categories,
 }: {
     categories: productCategoryType[];
 }) => {
-    const router = useRouter();
-
-    const handleCategoryClick = (category: productCategoryType) => {
-        if (category?._count?.subCategories > 0) {
-            router.push(`/categories/${category.id}`);
-        } else if (category?.isList) {
-            router.push(`/customer/products/list/${category.id}`);
-        } else {
-            router.push(`/customer/products?categoryId=${category.id}`);
-        }
-    };
-
     return (
         <div className="flex flex-col space-y-12">
             <Header category={categories[0]} />
@@ -32,7 +29,7 @@ export const ProductCategories = ({
                     <CategoryCard
                         key={category.id}
                         category={category}
-                        onClick={() => handleCategoryClick(category)}
+                        href={getCategoryHref(category)}
                     />
                 ))}
             </div>

@@ -1,4 +1,11 @@
+import type { Metadata } from "next";
 import { Plus } from "lucide-react";
+
+export const metadata: Metadata = {
+    title: "Products",
+    description:
+        "Manage printing catalog products, pricing tiers, variants, and availability.",
+};
 import Link from "next/link";
 
 import { QueryParams } from "@/types/types";

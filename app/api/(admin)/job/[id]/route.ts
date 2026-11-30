@@ -2,7 +2,7 @@ import { Prisma } from "@/lib/prisma";
 import { jobFormSchema } from "@/schemas/job.form.schema";
 import { auth } from "@/lib/auth";
 import serverResponse from "@/lib/serverResponse";
-import { allowedRoleForJobManagement } from "@/lib/constants";
+import { allowedRoleForJobManagement } from "@/lib/prisma-constants";
 import { ROLE } from "@prisma/client";
 
 export async function GET(

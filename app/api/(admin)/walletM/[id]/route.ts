@@ -1,8 +1,6 @@
 import { auth } from "@/lib/auth";
-import {
-    allowedRoleForAccountManagement,
-    defaultTransactionPerPage,
-} from "@/lib/constants";
+import { defaultTransactionPerPage } from "@/lib/constants";
+import { allowedRoleForAccountManagement } from "@/lib/prisma-constants";
 import serverResponse from "@/lib/serverResponse";
 import { QuerySchema } from "@/schemas/query.param.schema";
 import { Prisma as PrismaType, ROLE } from "@prisma/client";

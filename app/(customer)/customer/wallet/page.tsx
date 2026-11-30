@@ -1,4 +1,11 @@
+import type { Metadata } from "next";
 import { auth } from "@/lib/auth";
+
+export const metadata: Metadata = {
+    title: "My Wallet",
+    description:
+        "Check your Aditya Printify India wallet balance, UPI payment QR, and full transaction history.",
+};
 import { redirect } from "next/navigation";
 import { Prisma } from "@/lib/prisma";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";

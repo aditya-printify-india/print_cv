@@ -1,4 +1,11 @@
+import type { Metadata } from "next";
 import { QueryParams } from "@/types/types";
+
+export const metadata: Metadata = {
+    title: "Review Orders",
+    description:
+        "Review email submissions, uploaded print artwork files, and improper orders.",
+};
 
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Mail, Upload, AlertCircle } from "lucide-react";

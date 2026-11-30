@@ -96,7 +96,7 @@ export function Footer() {
                         <h3 className="text-base font-semibold text-foreground relative w-fit after:absolute after:bottom-0 after:left-0 after:w-1/2 after:h-0.5 after:bg-gradient-to-r after:from-primary after:to-cyan-500">
                             About
                         </h3>
-                        <nav className="space-y-2">
+                        <nav aria-label="About navigation" className="space-y-2">
                             <Link
                                 href="/about"
                                 className="flex items-center gap-2 text-xs text-muted-foreground hover:text-primary transition-colors group"
@@ -126,7 +126,7 @@ export function Footer() {
                         <h3 className="text-base font-semibold text-foreground relative w-fit after:absolute after:bottom-0 after:left-0 after:w-1/2 after:h-0.5 after:bg-gradient-to-r after:from-primary after:to-cyan-500">
                             Quick Links
                         </h3>
-                        <nav className="space-y-2">
+                        <nav aria-label="Quick links" className="space-y-2">
                             <Link
                                 href="/"
                                 className="flex items-center gap-2 text-xs text-muted-foreground hover:text-primary transition-colors group"
@@ -219,6 +219,7 @@ export function Footer() {
                             <Button
                                 variant="outline"
                                 size="sm"
+                                aria-label="Follow Aditya Printify India on Instagram"
                                 className="rounded-full h-8 w-8 p-0 hover:bg-gradient-to-r hover:from-pink-500 hover:to-purple-500 hover:text-white hover:border-transparent transition-all border-primary/20 group"
                             >
                                 <Instagram className="h-3 w-3 group-hover:scale-110 transition-transform" />
@@ -226,6 +227,7 @@ export function Footer() {
                             <Button
                                 variant="outline"
                                 size="sm"
+                                aria-label="Follow Aditya Printify India on Facebook"
                                 className="rounded-full h-8 w-8 p-0 hover:bg-gradient-to-r hover:from-blue-500 hover:to-primary hover:text-white hover:border-transparent transition-all border-primary/20 group"
                             >
                                 <Facebook className="h-3 w-3 group-hover:scale-110 transition-transform" />
@@ -233,6 +235,7 @@ export function Footer() {
                             <Button
                                 variant="outline"
                                 size="sm"
+                                aria-label="Follow Aditya Printify India on LinkedIn"
                                 className="rounded-full h-8 w-8 p-0 hover:bg-gradient-to-r hover:from-blue-400 hover:to-cyan-500 hover:text-white hover:border-transparent transition-all border-primary/20 group"
                             >
                                 <Linkedin className="h-3 w-3 group-hover:scale-110 transition-transform" />
@@ -240,6 +243,7 @@ export function Footer() {
                             <Button
                                 variant="outline"
                                 size="sm"
+                                aria-label="Follow Aditya Printify India on Twitter"
                                 className="rounded-full h-8 w-8 p-0 hover:bg-gradient-to-r hover:from-blue-400 hover:to-sky-500 hover:text-white hover:border-transparent transition-all border-primary/20 group"
                             >
                                 <Twitter className="h-3 w-3 group-hover:scale-110 transition-transform" />
@@ -269,16 +273,16 @@ export function Footer() {
                             Terms
                         </Link>
                         <Link
-                            href="#"
+                            href="/terms_and_conditions"
                             className="hover:text-primary transition-colors text-xs"
                         >
                             Privacy
                         </Link>
                         <Link
-                            href="#"
+                            href="/about"
                             className="hover:text-cyan-500 transition-colors text-xs"
                         >
-                            Cookies
+                            Services
                         </Link>
                     </div>
                 </div>
@@ -288,12 +292,14 @@ export function Footer() {
                     <p className="text-xs font-medium text-foreground mb-2">
                         Ready to start printing?
                     </p>
-                    <Button
-                        size="sm"
-                        className="w-full bg-gradient-to-r from-primary to-cyan-500 hover:from-primary/90 hover:to-cyan-600"
-                    >
-                        Get Started
-                    </Button>
+                    <Link href="/register" className="block">
+                        <Button
+                            size="sm"
+                            className="w-full bg-gradient-to-r from-primary to-cyan-500 hover:from-primary/90 hover:to-cyan-600"
+                        >
+                            Get Started
+                        </Button>
+                    </Link>
                 </div>
             </div>
         </footer>

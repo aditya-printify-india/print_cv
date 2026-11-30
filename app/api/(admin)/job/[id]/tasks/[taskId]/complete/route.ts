@@ -2,7 +2,7 @@ import { NextRequest } from "next/server";
 import { Prisma } from "@/lib/prisma";
 import serverResponse from "@/lib/serverResponse";
 import { auth } from "@/lib/auth";
-import { allowedRoleForOrderManagement } from "@/lib/constants";
+import { allowedRoleForOrderManagement } from "@/lib/prisma-constants";
 import { ROLE } from "@prisma/client";
 
 export async function PATCH(

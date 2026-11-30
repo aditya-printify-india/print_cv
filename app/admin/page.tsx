@@ -1,4 +1,11 @@
+import type { Metadata } from "next";
 import { Prisma } from "@/lib/prisma";
+
+export const metadata: Metadata = {
+    title: "Dashboard",
+    description:
+        "Overview of orders, revenue charts, top printing products, customers, staff, and recent print tasks.",
+};
 import { auth } from "@/lib/auth";
 import { redirect } from "next/navigation";
 import { RecentOrders } from "@/components/admin/recent-orders";

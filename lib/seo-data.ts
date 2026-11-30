@@ -52,7 +52,9 @@ export function buildPageMetadata({
             card: "summary_large_image",
             title,
             description,
-            images: [ogImage === "/opengraph-image" ? "/twitter-image" : ogImage],
+            images: [
+                ogImage === "/opengraph-image" ? "/twitter-image" : ogImage,
+            ],
         },
         ...(noIndex
             ? {

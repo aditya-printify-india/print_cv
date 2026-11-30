@@ -96,7 +96,10 @@ export function Footer() {
                         <h3 className="text-base font-semibold text-foreground relative w-fit after:absolute after:bottom-0 after:left-0 after:w-1/2 after:h-0.5 after:bg-gradient-to-r after:from-primary after:to-cyan-500">
                             About
                         </h3>
-                        <nav aria-label="About navigation" className="space-y-2">
+                        <nav
+                            aria-label="About navigation"
+                            className="space-y-2"
+                        >
                             <Link
                                 href="/about"
                                 className="flex items-center gap-2 text-xs text-muted-foreground hover:text-primary transition-colors group"

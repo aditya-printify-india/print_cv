@@ -55,7 +55,9 @@ export default function CtaSection() {
                                     variant="outline"
                                     className="w-full sm:w-auto border-white/30 text-black hover:bg-white/90"
                                 >
-                                    <Link href="#connect">Contact Our Team</Link>
+                                    <Link href="#connect">
+                                        Contact Our Team
+                                    </Link>
                                 </Button>
                             </div>
                         </div>

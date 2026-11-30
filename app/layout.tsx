@@ -51,6 +51,8 @@ export const metadata: Metadata = {
         "corporate printing solutions",
         "large format printing",
         "promotional printing",
+        "printvc",
+        "printvc.com",
     ],
     authors: [{ name: COMPANY_DATA.name }],
     creator: COMPANY_DATA.name,

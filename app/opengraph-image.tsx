@@ -61,7 +61,13 @@ export default function OpenGraphImage() {
                 </div>
 
                 {/* Main Title */}
-                <div style={{ display: "flex", flexDirection: "column", gap: "18px" }}>
+                <div
+                    style={{
+                        display: "flex",
+                        flexDirection: "column",
+                        gap: "18px",
+                    }}
+                >
                     <div
                         style={{
                             fontSize: "62px",
@@ -80,8 +86,9 @@ export default function OpenGraphImage() {
                             maxWidth: "920px",
                         }}
                     >
-                        Professional Printing Services — Business Cards, Brochures,
-                        Flyers, Banners, Letterheads, Envelopes & Custom Finishing
+                        Professional Printing Services — Business Cards,
+                        Brochures, Flyers, Banners, Letterheads, Envelopes &
+                        Custom Finishing
                     </div>
                 </div>
 

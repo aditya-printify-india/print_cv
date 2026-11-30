@@ -128,28 +128,35 @@ export function Footer() {
                         </h3>
                         <nav className="space-y-2">
                             <Link
-                                href="#"
+                                href="/"
                                 className="flex items-center gap-2 text-xs text-muted-foreground hover:text-primary transition-colors group"
                             >
                                 <ArrowRight className="h-3 w-3 text-primary/40 group-hover:text-primary transition-colors" />
                                 Home
                             </Link>
                             <Link
-                                href="#"
+                                href="/categories"
                                 className="flex items-center gap-2 text-xs text-muted-foreground hover:text-primary transition-colors group"
                             >
                                 <ArrowRight className="h-3 w-3 text-primary/40 group-hover:text-primary transition-colors" />
                                 Services
                             </Link>
                             <Link
-                                href="#"
+                                href="/free_design"
+                                className="flex items-center gap-2 text-xs text-muted-foreground hover:text-primary transition-colors group"
+                            >
+                                <ArrowRight className="h-3 w-3 text-primary/40 group-hover:text-primary transition-colors" />
+                                Designs
+                            </Link>
+                            <Link
+                                href="/login"
                                 className="flex items-center gap-2 text-xs text-muted-foreground hover:text-primary transition-colors group"
                             >
                                 <ArrowRight className="h-3 w-3 text-primary/40 group-hover:text-primary transition-colors" />
                                 Login
                             </Link>
                             <Link
-                                href="#"
+                                href="/register"
                                 className="flex items-center gap-2 text-xs text-muted-foreground hover:text-primary transition-colors group"
                             >
                                 <ArrowRight className="h-3 w-3 text-primary/40 group-hover:text-primary transition-colors" />

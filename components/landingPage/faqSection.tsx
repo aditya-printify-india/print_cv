@@ -104,7 +104,7 @@ export default function FaqSection() {
                         <p className="mb-6 text-muted-foreground">
                             Still have questions? Our team is here to help.
                         </p>
-                        <Link href="/contact">
+                        <Link href="#connect">
                             <Button className="bg-gradient-to-r from-primary to-cyan-500 hover:from-primary/90 hover:to-cyan-600 shadow-md">
                                 <MessageSquareText className="mr-2 h-4 w-4" />
                                 Contact Support
